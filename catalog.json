@@ -1,0 +1,62 @@
+[
+  {
+    "name": "AI Addendum",
+    "description": "Standard terms for AI features in a product, including the customer's use of the AI services and the treatment of inputs, outputs, and training data.",
+    "filename": "AI-Addendum.md"
+  },
+  {
+    "name": "Business Associate Agreement",
+    "description": "Standard terms for a provider that handles protected health information on behalf of a customer under HIPAA.",
+    "filename": "BAA.md"
+  },
+  {
+    "name": "Cloud Service Agreement",
+    "description": "Standard terms for buying and selling cloud services and SaaS subscriptions, including access, fees, data, and termination.",
+    "filename": "CSA.md"
+  },
+  {
+    "name": "Data Processing Agreement",
+    "description": "Standard terms for processing personal data, including controller and processor roles, subprocessors, security obligations, and international transfers.",
+    "filename": "DPA.md"
+  },
+  {
+    "name": "Design Partner Agreement",
+    "description": "Standard terms for giving a design partner early access to a product in exchange for feedback during development.",
+    "filename": "design-partner-agreement.md"
+  },
+  {
+    "name": "Mutual Non-Disclosure Agreement — Cover Page (v1.0)",
+    "description": "Fillable cover page for a mutual exchange of confidential information. It incorporates Common Paper's v1.0 Standard Terms by reference.",
+    "filename": "Mutual-NDA-coverpage.md"
+  },
+  {
+    "name": "Mutual Non-Disclosure Agreement — Standard Terms (v1.1)",
+    "description": "Standard terms for both parties' disclosure, use, and protection of confidential information. This version differs from the v1.0 terms referenced by the cataloged cover page.",
+    "filename": "Mutual-NDA.md"
+  },
+  {
+    "name": "Partnership Agreement",
+    "description": "Standard terms for a commercial partnership, including each party's obligations, use of marks, and termination.",
+    "filename": "Partnership-Agreement.md"
+  },
+  {
+    "name": "Pilot Agreement",
+    "description": "Standard terms for a short-term trial that lets a prospective customer evaluate a product before committing to a commercial agreement.",
+    "filename": "Pilot-Agreement.md"
+  },
+  {
+    "name": "Professional Services Agreement",
+    "description": "Standard terms for professional services performed under statements of work, including payment, deliverables, and intellectual property.",
+    "filename": "psa.md"
+  },
+  {
+    "name": "Service Level Agreement",
+    "description": "Standard terms for cloud service availability and support, including uptime targets, measurement, and service credits.",
+    "filename": "sla.md"
+  },
+  {
+    "name": "Software License Agreement",
+    "description": "Standard terms for licensing software to a customer, including permitted use, restrictions, fees, and termination.",
+    "filename": "Software-License-Agreement.md"
+  }
+]
